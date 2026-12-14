@@ -101,7 +101,20 @@
   "resolutions": {
     "**/axios/form-data": "^4.0.4",
     "**/jsdom/form-data": "^4.0.4",
-    "**/fast-xml-parser": "^4.5.4",
-    "**/tar": "^8.1.7"
+    "**/request/form-data": "^2.5.7",
+    "**/request/qs": "^6.17.2",
+    "**/is-svg/fast-xml-parser": "^5.12.1",
+    "**/tar": "^8.1.7",
+    "**/cross-spawn": "^7.1.2",
+    "**/hexo-github-repo-tag/axios": "^0.36.0",
+    "**/hexo-reference/markdown-it": "^14.3.3",
+    "**/css-what": "^8.1.0",
+    "**/external-editor/tmp": "^0.2.7",
+    "**/urllib-sync/urllib": "^2.44.1",
+    "**/hexo-plugin-socials/xmldom": "npm:@xmldom/xmldom@^0.8.15",
+    "**/hexo-generator-baidu-sitemap/hexo": "^7.3.0",
+    "**/hexo-git-backup/hexo": "^7.3.0",
+    "**/hexo-theme-nexmoe/hexo": "^7.3.0",
+    "**/hexo-component-inferno/hexo": "^7.3.0"
   }
 }
